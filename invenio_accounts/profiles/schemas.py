@@ -88,6 +88,8 @@ class UserProfileSchema(Schema):
 
     # profile research_groups tabs
     interest_in_joint_research_groups = fields.Boolean()
+    coil_participation = fields.Boolean()
+    research_with_us = fields.Boolean()
     relevant_publications = fields.String()
     relevant_projects = fields.String()
 
